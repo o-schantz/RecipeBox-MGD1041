@@ -191,8 +191,25 @@ img {
 /* parent container end */
 }
 
+/* Storage shelf */
+.storage-shelf {
+  padding: 4px;
+  margin: 6px;
+  display: block; 
+  width: 98%;
+  border: 3px solid;
+}
 
+.storage-shelf button {
+  width: 15%;
+  border: 2px solid;
+}
 
+.storage-shelf .boxes-area {
+  width: 95%;
+  border: 2px solid;
+  margin: 1%;
+}
 
 
 
