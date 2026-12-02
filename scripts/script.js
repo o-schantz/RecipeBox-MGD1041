@@ -140,7 +140,24 @@ function ingredientListFormatter(recipe) {
 };
 
 
+/* Side Menu for Display Options */
 
+/* Event Listener for Opening Sidebar */
+const sidebarButton = document.getElementById("sidebutton");
+const sideNavBlock = document.getElementById("sidenav");
+
+$(sidebarButton).on("click", function(e){
+    sideNavBlock.style.width = "25%";
+
+});
+
+
+// Event Listener for Closing Sidebar
+const closeSideBtn = document.getElementsByClassName("closebtn");
+
+$(closeSideBtn).on("click", function(e){
+    sideNavBlock.style.width = "0px";
+});
 
 
 

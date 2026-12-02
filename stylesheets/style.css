@@ -44,8 +44,50 @@ nav li a:hover {
   color: black;
 }
 
+/* Side Navigation Menu */ 
+
+
+/* Position and style the close button (top right corner) */
+
+.sidenav {
+  height: 100vh;
+  width: 0;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: whitesmoke;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+#sidebarContent {
+  border: 2px solid;
+  margin: 2%;
+  vertical-align: top;
+  margin-top: 0%;
+}
+
+#sidebarContent .closebtn {
+  width: 20%;
+  vertical-align: top;
+}
+
+#sidebarContent label {
+  float: right;
+  float: clear;
+}
+
+#sidebarContent #contentRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4%;
+}
+
+
 /* Index page tabs */
-/* Reference: https://freefrontend.com/css-tabs/#pure-css-tab-module-l */
+/* Reference: htts://freefrontend.com/css-tabs/#pure-css-tab-module-l */
 
 .tabs {
   display: flex;

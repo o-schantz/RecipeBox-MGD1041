@@ -17,9 +17,20 @@
     <body>
         <!--Connect scripts-->
         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-        <script src="script.js"></script>
+        <script src="/scripts/script.js"></script>
 
         <!--Navigation area-->
+
+        <div id="sidenav" class="sidenav">
+            <div id="sidebarContent">
+                <div id="contentRow">
+                <button class="closebtn" name="closebtn" aria-label="Close side menu">&#x2716;</button>
+                <label for="closebtn">Close sidebar</label>
+                </div>
+                <a href="/pages/settings.html">Settings</a>
+            </div>
+        </div>
+
         <!--Update navigation area to contain image overlay -->
         <div class="navigation-area">
             <nav>
@@ -35,23 +46,26 @@
                     <li>
                         <a href="pages/plan.html">Plan your meals</a>
                     </li>
+                    <li>
+                        <button id="sidebutton">&#10045;</button>
+                    </li>
                 </ul>        
             </nav>
         </div>
         
-    
-        <div class="tabs">
+        <main id="main">
+            <div class="tabs">
             <!--tab one-->
             <input type="radio" name="tabs" id="tabone" checked="checked">
             <label for="tabone">Search</label>
             <div class="tab" id="step1">
-                <h1>Find recipes and filter by ingredients</h1>
-                <p>Find and browse recipes from TheMealDB.</p>
+                <h1>Find recipes</h1>
+                <p>Browse and save recipes from TheMealDB.</p>
             </div>
 
             <!--tab two-->
                <input type="radio" name="tabs" id="tabtwo">
-                <label for="tabtwo">Shop</label>
+                <label for="tabtwo">Update</label>
             <div class="tab" id="step2">
                 <h1>Use your customized grocery list</h1>
                 <p>Reduce food waste and shop efficiently with grocery lists based on your selected recipes</p>
@@ -59,12 +73,16 @@
 
             <!--tab three-->
             <input type="radio" name="tabs" id="tabthree">
-            <label for="tabthree">Plan</label>
+            <label for="tabthree">Update</label>
             <div class="tab" id="step3">
                 <h1>Assign recipes to days of the week</h1>
                 <p>Know how long your food will last with a meal planner integrated with your recipe and shopping list</p>
             </div>
         </div>
+
+
+        </main>
+       
 
         <div class="account-form-table">
             <table>
@@ -111,10 +129,5 @@
 
             </table>
         </div>
-
-
-      <!--Connect scripts-->
-        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-        <script src="/scripts/script.js"></script>
     </body>
 </html>
