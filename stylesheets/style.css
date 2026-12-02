@@ -1,6 +1,9 @@
 /* Last Validated: 11/20 with no errors */
 
 body { 
+    margin: 0;
+    width: 100%;
+    height: 100%;               
     background: #F5DBB6;
     font-family: "Cantarell", sans-serif;
     font-weight: 550;
@@ -30,24 +33,25 @@ h3 {
 .navigation-area {
   background-color: #7D8C2A;
   display: flex;
-  justify-content: space-between;
 }
 
-nav li {
-  display: inline-block; 
-  margin: 0 10px;
+.navigation-area ul {
+  display: flex;
+}
+
+.navigation-area nav ul li {
+  margin: 15px;
   font-weight: bold;
+  list-style-type: none;
 }
 
-nav li a:hover {
+.navigation-area nav li a:hover {
   background-color: #F4FDE8;
   color: black;
 }
 
+
 /* Side Navigation Menu */ 
-
-
-/* Position and style the close button (top right corner) */
 
 .sidenav {
   height: 100vh;
@@ -55,10 +59,10 @@ nav li a:hover {
   position: fixed;
   top: 0;
   right: 0;
-  background-color: whitesmoke;
+  background-color: #7D8C2A;
   overflow-x: hidden;
   transition: 0.5s;
-  padding-top: 60px;
+  padding-top: 1%;
 }
 
 #sidebarContent {
