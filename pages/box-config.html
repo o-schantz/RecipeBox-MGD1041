@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Plan</title>
+        <!--Connect stylesheet-->
+        <link rel="stylesheet" href="/stylesheets/style.css">
+        <!--Connect font API and stylesheet-->
+        <!--Font families: Cantarell (content) and Chango (headings)-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Chango&display=swap" rel="stylesheet">
+    </head>
+    <!--Validator is picking up on a stray end head tag at line 14 but no stray head tag?-->
+
+    <body>
+        <!--Connect scripts-->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="/scripts/script.js"></script>
+
+        <!-- Upper navigation area -->
+        <div class="navigation-area"> <!-- color area to contain nav and logo -->
+            <nav>
+                <ul>
+                    <li>
+                        <a href="/index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="search.html">Search for recipes</a>
+                    </li>
+
+                    <li>
+                        <a href="list.html">View your grocery lists</a>
+                    </li>
+                    
+                    <li>
+                        <a href="plan.html">Plan your meals</a>
+                    </li>        
+                </ul>
+            </nav>
+        </div>
+
+        <main>
+            <div id="form-area">
+                <form>
+                    <h1>Create Your Recipe Box</h1>
+
+                    <fieldset>
+                    <legend for="box-name">Box Name</legend>
+                    <input type="text" placeholder="Example: Dinner party">
+                    </fieldset>
+
+                    <fieldset>
+                    <legend for="cat-selector">Select Your Recipe Sorting Categories</legend>
+
+                        <div>
+                            <input type="checkbox" id="appetizers" name="cat-selector" value="appetizers">
+                            <label for="appetizers">Appetizers</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="bp" name="cat-selector" value="bp">
+                            <label for="bp">Bread & Pasta</label>
+                        </div>
+
+
+                        <div>
+                            <input type="checkbox" id="breakfast" name="cat-selector" value="breakfast">
+                            <label for="breakfast">Breakfast</label>
+                        </div>
+
+
+                        <div>
+                            <input type="checkbox" id="desserts" name="cat-selector" value="desserts">
+                            <label for="desserts">Desserts</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="eggs" name="cat-selector" value="eggs">
+                            <label for="eggs">Eggs</label>
+                        </div>
+
+
+                        <div>
+                            <input type="checkbox" id="entrees" name="cat-selector" value="entrees">
+                            <label for="entrees">Entrees</label>
+                        </div>
+
+
+                        <div>
+                            <input type="checkbox" id="meat" name="cat-selector" value="meat">
+                            <label for="meat">Meat</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="sauces" name="cat-selector" value="sauces">
+                            <label for="sauces">Sauces</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="seafood" name="cat-selector" value="seafood">
+                            <label for="seafood">Seafood</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="sides" name="cat-selector" value="sides">
+                            <label for="sides">Sides</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="veg" name="cat-selector" value="veg">
+                            <label for="veg">Vegtables</label>
+                        </div>
+                    </fieldset>
+
+                    <input type="button" value="Create Box">
+                </form>
+
+            </div>
+
+
+
+
+        </main>
+
+</body>
+</html>

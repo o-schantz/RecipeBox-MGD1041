@@ -200,7 +200,7 @@ img {
   border: 3px solid;
 }
 
-.storage-shelf button {
+.storage-shelf input {
   width: 15%;
   border: 2px solid;
 }
@@ -251,6 +251,15 @@ img {
   border: 2px solid;
   padding: 5px;
   margin: 5px;
+}
+
+
+
+/* Box Config Page */
+#form-area {
+  border: 2px solid;
+  margin: 1%;
+  padding: 1%;
 }
 
 
