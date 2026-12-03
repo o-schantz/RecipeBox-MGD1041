@@ -93,6 +93,12 @@ h3 {
 /* Index page tabs */
 /* Reference: htts://freefrontend.com/css-tabs/#pure-css-tab-module-l */
 
+#tabContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -141,48 +147,18 @@ h3 {
   display: block;
 }
 
-/* Account forms and form table */
-
-/* Form table */ 
-.account-form-table {
-  border: 2px solid;
-  margin: 7%;
-  padding: 2%;
-}
-
-.account-form-table table {
-  border: 2px solid orange;
-  width: 100%;
-}
-
-.account-form-table th {
-  border: 2px solid;
-}
-
-.account-form-table form {
-  padding: 2%;
-  width: 80%;
-  border: 2px dashed;
-}
-
-.account-form-table label {
-    display: flex;
-  justify-content: space-between;
-}
-
-.account-form-table input {
-  width: 85%;
-}
-
 
 /* Recipe cards generated from API query */
 /* class recipe-card */
 .recipe-card {
-  display: inline-block;
   box-sizing: border-box;
-  border: 3px solid;
   padding: 5px;
   width: 95%;
+  margin: auto;
+  margin: 1% auto;
+  display: block; 
+  width: 98%;
+  border: 3px solid;
 }
 
 /* Text on recipe cards  */ 
@@ -197,13 +173,12 @@ h3 {
 
 .recipe-title {
   font-family: "Chango", sans-serif;
-  font-weight: 400;
   font-style: normal;
   grid-area: title;
   text-align: center;
 }
 
-.country .ingredientsUL img{
+.country img {
   grid-area: details1;
 }
 
@@ -216,10 +191,7 @@ img {
   grid-area: details2;
 }
 
-.ingredientsUL {
-  border: 2px solid;
-  
-}
+
 
 .country {
     font-family: "Cantarell", sans-serif;
@@ -239,8 +211,8 @@ img {
 
 /* Storage shelf */
 .storage-shelf {
-  padding: 4px;
-  margin: 6px;
+  padding: 6px;
+  margin: 1% auto;
   display: block; 
   width: 98%;
   border: 3px solid;
@@ -258,12 +230,12 @@ img {
 }
 
 
-
+/* Recipe search area */
 
 /* Recipe search field */ 
 #recipeSearchField {
-  padding: 4px;
-  margin: 6px;
+  padding: 5px;
+  margin: auto;
   display: block; 
   width: 98%;
   border: 3px solid;

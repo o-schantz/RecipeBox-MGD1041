@@ -53,7 +53,8 @@
             </nav>
         </div>
         
-        <main id="main">
+      
+        <div id="tabContainer">
             <div class="tabs">
             <!--tab one-->
             <input type="radio" name="tabs" id="tabone" checked="checked">
@@ -80,54 +81,6 @@
             </div>
         </div>
 
-
-        </main>
-       
-
-        <div class="account-form-table">
-            <table>
-                <!-- table row -->
-                 <!-- header row -->
-                <tr>
-                    <th>Create an Account</th>
-                    <th>Log In</th>
-                </tr>
-                <!-- table row -->
-                <tr>
-                    <td>
-                        <!-- https://medium.com/@jonatanvm/user-data-in-your-web-app-best-practices-for-storage-and-security-86575ef10ac0 -->
-                        <!-- https://stackoverflow.com/questions/15801456/what-is-the-best-way-to-save-user-data-in-a-web-app-which-expects-frequent-user -->
-                        <!-- https://medium.com/@hfeitosa/fb-questions-how-can-i-create-a-favorite-button-in-php-58c62a1901bc -->
-                        <!-- Form for creating an account-->
-                        <form action="/scripts/accounts_post.php" method="POST">
-                            <!-- UPDATE -->
-                            <label for="usernameCreate">Create your username</label>
-                            <input type="text" placeholder="Create your username" name="usernameCreate" id="usernameCreate"><br>
-                            <label for="passwordCreate">Create your password</label>
-                            <input type="password" placeholder="Create your password" name="passwordCreate" id="passwordCreate"><br>
-                            <label for="passwordConfirm">Confirm your password</label>
-                            <input type="password" placeholder="Confirm your password" name="passwordConfirm" id="passwordConfirm"><br>
-                            <input type="submit" value="Create your account" name="createSubmit"><br>
-                        </form>
-                    </td>
-
-                    <td>
-                        <!-- Form for accessing an existing account -->
-                       <form action="/scripts/accounts_post.php" method="POST">
-                            <!-- UPDATE -->
-                            <label for="usernameEnter">Enter your username</label>
-                            <input type="text" placeholder="Enter your username" name="usernameEnter" id="usernameEnter"><br>
-                            <label for="passwordEnter">Enter your password</label>
-                            <input type="password" placeholder="Enter your password" name="passwordEnter" id="passwordEnter"><br>
-                            <label for="passwordConfirm">Confirm your password</label>
-                            <input type="password" placeholder="Confirm your password" name="passwordConfirmExisting" id="passwordConfirmExisting"><br>
-                            <input type="submit" value="Log in" name="createSubmit"><br>
-                        </form>
-                    </td>
-                </tr>
-
-
-            </table>
-        </div>
+    
     </body>
 </html>

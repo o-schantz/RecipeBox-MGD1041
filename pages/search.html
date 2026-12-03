@@ -53,14 +53,6 @@
 
         </div>
 
-
-
-
-
-
-
-
-
         <!--Different color horizontal section to draw attention to filter options-->
         <div class="filter-container">
             <!--Input fields for user to set filter -->
@@ -70,33 +62,35 @@
             <!--Input field to add to specific list (for later scheduling) -->
         </div>
         
-        <div id="search-area">
-            <div id="recipeSearchField">
-                <form id="searchForm" class="search-form" >
-                    <button type="submit" id="searchButton">Search</button>
-                    <input type="text" id="searchInput" placeholder="Enter search term, like 'rice' or 'fish'">
-                </form>
-                <!--End of search form-->
+        <div id="searchcontent">
+            <div id="search-area">
+                <div id="recipeSearchField">
+                    <form id="searchForm" class="search-form" >
+                        <button type="submit" id="searchButton">Search</button>
+                        <input type="text" id="searchInput" placeholder="Enter search term, like 'rice' or 'fish'">
+                    </form>
+                    <!--End of search form-->
+                </div>
             </div>
-        </div>
 
-        <div id="results-display">
-            <!-- Display API recipe results as tabbed cards with category and cuisine on tab labels -->
-            <div class="recipes-wrapper">
-                <div id="recipesContainer">
-                    <!-- Placement area for API return -->
+            <div id="results-display">
+                <!-- Display API recipe results as tabbed cards with category and cuisine on tab labels -->
+                <div class="recipes-wrapper">
+                    <div id="recipesContainer">
+                        <!-- Placement area for API return -->
+                        <p>Search results will appear here</p>
+                    <div id="recipesDetails">
+                        <!--Placement area for JavaScript function on API return -->
+                    <div>
+                        <!-- -->
+                    </div>
+                    </div>
+
+                    </div>
+                </div>
                 
-                <div id="recipesDetails">
-                    <!--Placement area for JavaScript function on API return -->
-                   <div>
-                    <!-- -->
-                   </div>
-                </div>
-
-                </div>
+                <!--If ingredients in API result recipe have any amount left in the stored ingredients left from previous lists, change display of recipe card-->
             </div>
-            
-            <!--If ingredients in API result recipe have any amount left in the stored ingredients left from previous lists, change display of recipe card-->
         </div>
 
 
