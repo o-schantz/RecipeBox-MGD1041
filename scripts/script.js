@@ -47,11 +47,53 @@ async function searchRecipes(searchTerm){
   }
 }
 
+//Match ingredient and amount keys by number
+function ingredientListFormatter(recipe) {
+  // Interpret and format the ingredients for each recipe in search results
+      //For each recipe, iterate through 
+      // get the ingredients: keys strIngredient# numbers 1-20 and strMeasure# numbers 1-20 with ingredient and measure associated by number in key
+      const ingredientList = [];
+      const recipeID = recipe[`idMeal`];
+      const listObject = {
+        id: recipeID,
+        listArray: ingredientList
+      };
+      //console.log(listObject);
+
+      //Instead of an array, create an object where the first property is the recipe name and recipe id
+        for (let i = 1; i <= 20; i++){
+        //iterate through the keys
+        const ingredient = recipe[`strIngredient${i}`];
+        const measure = recipe[`strMeasure${i}`];
+        //console.log(measure, ingredient);
+
+        var fullIngredient = measure + " " + ingredient;
+      
+        ingredientList.push(fullIngredient);
+      
+        
+        //console.log(ingredientList);
+      };
+    //console.log(ingredientList);
+    return listObject;
+    
+};
+
+
 //Function to read through and render recipes
 function renderRecipes(recipes){
   recipesContainer.innerHTML = ""; //Clear the container of any previous search results
   if(recipes.length > 0){ //Check that the storage array contains results from API
     recipes.forEach(recipe => { //Iterate through the results
+      
+      //console.log(recipe);
+
+      const ingredients = ingredientListFormatter(recipe);
+      //console.log(ingredients);
+
+  
+
+
       //Generate a recipe card for each recipe
       //data-recipe-id follows standard formatting of lowercase with -id at end
       const recipeCard = ` 
@@ -64,13 +106,45 @@ function renderRecipes(recipes){
             <p class="list-label">Ingredients:</p>
             <ul class="ingredientsUL">
               <li class="ingredientsLI">
-              
+  
               </li>
             </ul>
             <p class="recipe-instructions rec-details">${recipe.strInstructions}</p>
             </div>
         </div>
       `; //Closing semicolon of recipeCard
+
+      //Add ingredients formatted as a list prior to adding the card to the document
+
+      if (ingredients.id === recipe.idMeal) {
+        //if the ingredient list id matches the recipe id
+
+        const ingredArray = ingredients.listArray;
+        //console.log(ingredArray);
+
+      
+        for (let i=0; i < ingredArray.length; i++){
+          //console.log(ingredArray[i]);
+          
+          $('.ingredientsUL').append("<li>" + ingredArray[i] + "</li>");
+          
+        };
+        //within the ingredientList array inside the object ingredients,
+        //iterate through array 
+        //all arrays are 20 items long because the maximum number of ingredients in API return recipes is 20
+        //for (const item of ingredients.ingredientList){
+          //console.log(item);
+        //}
+
+        //create a list item for each array item that is not null or empty
+
+      };
+      
+      /*ingredients.forEach(function(item){
+        $('.ingredientsUL').append('<li>' + item + '</li>');
+      }); */
+
+      
       recipesContainer.innerHTML += recipeCard; //Add each recipe card with content to the HTML of recipesContainer
       //for styling: the recipe cards are in the recipesContainer element
 
@@ -84,7 +158,7 @@ function renderRecipes(recipes){
 }
 
 
-
+//Change content of onclick to render when the card loads instead of when the card is clicked
 
 //View recipe details when card is clicked
 //Event listener for recipe card click
@@ -97,47 +171,15 @@ $(recipesContainer).on("click", function(e){
     //array.find 
     //arrow function to access the idMeal key in the array storing the API return if the idMeal value exactly matches the recipeID variable
     const recipe = recipes.find(recipe => recipe.idMeal === recipeId)
-    console.log(recipe);
+    //console.log(recipe);
     //openRecipeDetails(recipe);
-    const ingredientsList = ingredientListFormatter(recipe);
+    
   }
 })
 
 //Create storage for ingredients
 
-//Match ingredient and amount keys by number
-function ingredientListFormatter(recipe) {
-  // Access keys of relevant information and assign them to elements of the on-click view
 
-  //Update to handle any null values
-  //for value in list of keys, if value is null, set value to... "something"
-  if (recipe.strMeal || recipe.strMealThumb || recipe.strMeal != ""){
-    recipeTitle.textContent = recipe.strMeal;
-    recipe.src = recipe.strMealThumb;
-    recipeImage.alt = recipe.strMeal;
-  } 
-
-  //Clear ingredients and instructions so the information resets between recipes
-  recipeIngredients.innerHTML = "";
-  recipeInstructions.textContent = "";
-
-
-  const ingreidentList = document.getElementById("ingredientsUL");
-  const ingredientEach = document.createElement('li');
-
-  // get the ingredients: keys strIngredient# numbers 1-20 and strMeasure# numbers 1-20 with ingredient and measure associated by number in key
-  for (let i = 1; i <= 20; i++){
-    //iterate through the keys
-
-    // within the recipe passed to the function, the value of ingredient is each strIngredient#
-    const ingredient = recipe[`strIngredient${i}`];
-    const measure = recipe[`strMeasure${i}`];
-
-    ingredientEach.textContent = (`${measure} - ${ingredient}`);
-
-    ingreidentList.appendChild(ingredientEach);
-}
-};
 
 
 /* Side Menu for Display Options */
